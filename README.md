@@ -1,6 +1,4 @@
-<h1 data-importer="text" align="center">Hey </h1>
 
-###
 
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
